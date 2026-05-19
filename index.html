@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="Cache-Control" content="no-store" />
+  <title>Exportaciones por puerto y destino</title>
+  <link rel="stylesheet" href="styles.css?v=multi-chapter-20260519" />
+</head>
+<body>
+  <main id="app">
+    <aside id="controlPanel">
+      <div class="brand">
+        <span class="eyebrow">Exportaciones Colombia</span>
+        <h1>Puerto a destino</h1>
+      </div>
+
+      <section class="panel-block">
+        <label for="yearSelect">Año</label>
+        <select id="yearSelect"></select>
+      </section>
+
+      <section class="panel-block">
+        <label for="codSalSelect">Lugar de salida</label>
+        <select id="codSalSelect"></select>
+      </section>
+
+      <section class="panel-block">
+        <label for="viaSelect">Vía</label>
+        <select id="viaSelect"></select>
+      </section>
+
+      <section class="panel-block">
+        <label for="modadSelect">Modalidad</label>
+        <select id="modadSelect"></select>
+      </section>
+
+      <section class="panel-block">
+        <label for="chapterSelect">Capítulo arancelario</label>
+        <div id="chapterSelect" class="multi-check" role="group" aria-label="Capítulo arancelario"></div>
+      </section>
+
+      <section id="metrics" class="metric-grid"></section>
+
+      <section class="panel-block">
+        <h2>Top capítulos</h2>
+        <div id="chapterList" class="rank-list"></div>
+      </section>
+    </aside>
+
+    <section id="vizArea">
+      <header id="topBar">
+        <div>
+          <span class="eyebrow">Puerto de salida en Colombia</span>
+          <h2>Lugar de salida hacia destino internacional</h2>
+        </div>
+      </header>
+
+      <div id="maps">
+        <section class="map-card">
+          <svg id="worldMap" aria-label="Mapa mundial de destinos por puerto de salida"></svg>
+        </section>
+      </div>
+
+      <div id="tooltip" class="tooltip hidden"></div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/shpjs@latest/dist/shp.min.js"></script>
+  <script src="src/main.js?v=multi-chapter-20260519"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+  "source": "Catalogo inicial editable para visualizacion. Coordenadas aproximadas de lugar de salida.",
+  "notes": [
+    "Actualizar con una fuente oficial si se consigue lat/lon puntual por COD_SAL.",
+    "Los codigos sin coordenada se dibujan en listas/metricas, pero no como nodo espacial."
+  ],
+  "locations": [
+    {"COD_SAL":"CTG","label":"Cartagena","lat":10.3910,"lon":-75.4794,"kind":"puerto"},
+    {"COD_SAL":"BUN","label":"Buenaventura","lat":3.8801,"lon":-77.0312,"kind":"puerto"},
+    {"COD_SAL":"SMR","label":"Santa Marta","lat":11.2408,"lon":-74.1990,"kind":"puerto"},
+    {"COD_SAL":"BAQ","label":"Barranquilla","lat":10.9639,"lon":-74.7964,"kind":"puerto"},
+    {"COD_SAL":"CVE","label":"CoveÃ±as","lat":9.4027,"lon":-75.6800,"kind":"puerto"},
+    {"COD_SAL":"RCH","label":"Riohacha","lat":11.5444,"lon":-72.9072,"kind":"puerto"},
+    {"COD_SAL":"TRB","label":"Turbo","lat":8.0926,"lon":-76.7282,"kind":"puerto"},
+    {"COD_SAL":"TCO","label":"Tumaco","lat":1.8067,"lon":-78.7647,"kind":"puerto"},
+    {"COD_SAL":"MAM","label":"Mamonal / Cartagena","lat":10.3094,"lon":-75.5116,"kind":"puerto", "provisional": true},
+    {"COD_SAL":"BOG","label":"BogotÃ¡","lat":4.7110,"lon":-74.0721,"kind":"aereo"},
+    {"COD_SAL":"MDE","label":"MedellÃ­n / Rionegro","lat":6.1645,"lon":-75.4231,"kind":"aereo"},
+    {"COD_SAL":"CLO","label":"Cali / Palmira","lat":3.5432,"lon":-76.3816,"kind":"aereo"},
+    {"COD_SAL":"PEI","label":"Pereira","lat":4.8133,"lon":-75.6961,"kind":"aereo"},
+    {"COD_SAL":"BGA","label":"Bucaramanga","lat":7.1193,"lon":-73.1227,"kind":"aereo"},
+    {"COD_SAL":"AXM","label":"Armenia","lat":4.4528,"lon":-75.7664,"kind":"aereo"},
+    {"COD_SAL":"APO","label":"ApartadÃ³","lat":7.8828,"lon":-76.6329,"kind":"aereo"},
+    {"COD_SAL":"CUC","label":"CÃºcuta","lat":7.8891,"lon":-72.4967,"kind":"frontera"},
+    {"COD_SAL":"IPI","label":"Ipiales","lat":0.8250,"lon":-77.6397,"kind":"frontera"},
+    {"COD_SAL":"MAI","label":"Maicao","lat":11.3778,"lon":-72.2414,"kind":"frontera", "provisional": true},
+    {"COD_SAL":"PUU","label":"Puerto AsÃ­s","lat":0.5133,"lon":-76.5000,"kind":"frontera", "provisional": true},
+    {"COD_SAL":"LET","label":"Leticia","lat":-4.2153,"lon":-69.9406,"kind":"frontera"}
+  ]
+}

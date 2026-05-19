@@ -1,0 +1,922 @@
+{
+  "schema_version": "exports-viz-v1",
+  "source": "expo_desde_2001.ipynb",
+  "default_year": 2025,
+  "years": [
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "files": [
+    {
+      "year": 2004,
+      "path": "./data/exports_year_2004.json",
+      "local_file": "exports_year_2004.json"
+    },
+    {
+      "year": 2005,
+      "path": "./data/exports_year_2005.json",
+      "local_file": "exports_year_2005.json"
+    },
+    {
+      "year": 2006,
+      "path": "./data/exports_year_2006.json",
+      "local_file": "exports_year_2006.json"
+    },
+    {
+      "year": 2007,
+      "path": "./data/exports_year_2007.json",
+      "local_file": "exports_year_2007.json"
+    },
+    {
+      "year": 2008,
+      "path": "./data/exports_year_2008.json",
+      "local_file": "exports_year_2008.json"
+    },
+    {
+      "year": 2009,
+      "path": "./data/exports_year_2009.json",
+      "local_file": "exports_year_2009.json"
+    },
+    {
+      "year": 2010,
+      "path": "./data/exports_year_2010.json",
+      "local_file": "exports_year_2010.json"
+    },
+    {
+      "year": 2011,
+      "path": "./data/exports_year_2011.json",
+      "local_file": "exports_year_2011.json"
+    },
+    {
+      "year": 2012,
+      "path": "./data/exports_year_2012.json",
+      "local_file": "exports_year_2012.json"
+    },
+    {
+      "year": 2013,
+      "path": "./data/exports_year_2013.json",
+      "local_file": "exports_year_2013.json"
+    },
+    {
+      "year": 2014,
+      "path": "./data/exports_year_2014.json",
+      "local_file": "exports_year_2014.json"
+    },
+    {
+      "year": 2015,
+      "path": "./data/exports_year_2015.json",
+      "local_file": "exports_year_2015.json"
+    },
+    {
+      "year": 2016,
+      "path": "./data/exports_year_2016.json",
+      "local_file": "exports_year_2016.json"
+    },
+    {
+      "year": 2017,
+      "path": "./data/exports_year_2017.json",
+      "local_file": "exports_year_2017.json"
+    },
+    {
+      "year": 2018,
+      "path": "./data/exports_year_2018.json",
+      "local_file": "exports_year_2018.json"
+    },
+    {
+      "year": 2019,
+      "path": "./data/exports_year_2019.json",
+      "local_file": "exports_year_2019.json"
+    },
+    {
+      "year": 2020,
+      "path": "./data/exports_year_2020.json",
+      "local_file": "exports_year_2020.json"
+    },
+    {
+      "year": 2021,
+      "path": "./data/exports_year_2021.json",
+      "local_file": "exports_year_2021.json"
+    },
+    {
+      "year": 2022,
+      "path": "./data/exports_year_2022.json",
+      "local_file": "exports_year_2022.json"
+    },
+    {
+      "year": 2023,
+      "path": "./data/exports_year_2023.json",
+      "local_file": "exports_year_2023.json"
+    },
+    {
+      "year": 2024,
+      "path": "./data/exports_year_2024.json",
+      "local_file": "exports_year_2024.json"
+    },
+    {
+      "year": 2025,
+      "path": "./data/exports_year_2025.json",
+      "local_file": "exports_year_2025.json"
+    }
+  ],
+  "catalogs": {
+    "capitulos_arancel": [
+      {
+        "CAPITULO_SUBPARTIDA": "01",
+        "CAPITULO_NOMBRE": "Animales vivos",
+        "CAPITULO_LABEL": "01 - Animales vivos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "02",
+        "CAPITULO_NOMBRE": "Carnes y despojos comestibles",
+        "CAPITULO_LABEL": "02 - Carnes y despojos comestibles"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "03",
+        "CAPITULO_NOMBRE": "Pescados y crustáceos, moluscos e invertebrados acuáticos",
+        "CAPITULO_LABEL": "03 - Pescados y crustáceos, moluscos e invertebrados acuáticos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "04",
+        "CAPITULO_NOMBRE": "Leche y productos lácteos, huevos, miel",
+        "CAPITULO_LABEL": "04 - Leche y productos lácteos, huevos, miel"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "05",
+        "CAPITULO_NOMBRE": "Demás productos de origen animal",
+        "CAPITULO_LABEL": "05 - Demás productos de origen animal"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "06",
+        "CAPITULO_NOMBRE": "Plantas vivas y productos de la floricultura",
+        "CAPITULO_LABEL": "06 - Plantas vivas y productos de la floricultura"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "07",
+        "CAPITULO_NOMBRE": "Legumbres y hortalizas, plantas, raíces y tubérculos",
+        "CAPITULO_LABEL": "07 - Legumbres y hortalizas, plantas, raíces y tubérculos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "08",
+        "CAPITULO_NOMBRE": "Frutos comestibles, cortezas de agrios o melones",
+        "CAPITULO_LABEL": "08 - Frutos comestibles, cortezas de agrios o melones"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "09",
+        "CAPITULO_NOMBRE": "Café, té, yerba mate y especias",
+        "CAPITULO_LABEL": "09 - Café, té, yerba mate y especias"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "10",
+        "CAPITULO_NOMBRE": "Cereales",
+        "CAPITULO_LABEL": "10 - Cereales"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "11",
+        "CAPITULO_NOMBRE": "Productos de molinería, malta, almidón y fécula",
+        "CAPITULO_LABEL": "11 - Productos de molinería, malta, almidón y fécula"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "12",
+        "CAPITULO_NOMBRE": "Semillas y frutos oleaginosos, forrajes",
+        "CAPITULO_LABEL": "12 - Semillas y frutos oleaginosos, forrajes"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "13",
+        "CAPITULO_NOMBRE": "Gomas, resinas, y demás jugos y extractos vegetales",
+        "CAPITULO_LABEL": "13 - Gomas, resinas, y demás jugos y extractos vegetales"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "14",
+        "CAPITULO_NOMBRE": "Materias trenzables y demás productos vegetales",
+        "CAPITULO_LABEL": "14 - Materias trenzables y demás productos vegetales"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "15",
+        "CAPITULO_NOMBRE": "Grasas y aceites animales o vegetales",
+        "CAPITULO_LABEL": "15 - Grasas y aceites animales o vegetales"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "16",
+        "CAPITULO_NOMBRE": "Preparaciones de carne, pescado, crustáceos, moluscos",
+        "CAPITULO_LABEL": "16 - Preparaciones de carne, pescado, crustáceos, moluscos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "17",
+        "CAPITULO_NOMBRE": "Azúcares y artículos confitería",
+        "CAPITULO_LABEL": "17 - Azúcares y artículos confitería"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "18",
+        "CAPITULO_NOMBRE": "Cacao y sus preparaciones",
+        "CAPITULO_LABEL": "18 - Cacao y sus preparaciones"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "19",
+        "CAPITULO_NOMBRE": "Preparaciones a base de cereal, harina, leche; pastelería",
+        "CAPITULO_LABEL": "19 - Preparaciones a base de cereal, harina, leche; pastelería"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "20",
+        "CAPITULO_NOMBRE": "Preparaciones de legumbres u hortalizas, frutos, otras",
+        "CAPITULO_LABEL": "20 - Preparaciones de legumbres u hortalizas, frutos, otras"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "21",
+        "CAPITULO_NOMBRE": "Preparaciones alimenticias diversas",
+        "CAPITULO_LABEL": "21 - Preparaciones alimenticias diversas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "22",
+        "CAPITULO_NOMBRE": "Bebidas, líquidos alcohólicos y vinagre",
+        "CAPITULO_LABEL": "22 - Bebidas, líquidos alcohólicos y vinagre"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "23",
+        "CAPITULO_NOMBRE": "Residuos industrias alimentarias. Alimentos para animales",
+        "CAPITULO_LABEL": "23 - Residuos industrias alimentarias. Alimentos para animales"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "24",
+        "CAPITULO_NOMBRE": "Tabaco, sucedáneos del tabaco elaborados",
+        "CAPITULO_LABEL": "24 - Tabaco, sucedáneos del tabaco elaborados"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "25",
+        "CAPITULO_NOMBRE": "Sal; azufre; tierras y piedras; yesos, cales y cementos",
+        "CAPITULO_LABEL": "25 - Sal; azufre; tierras y piedras; yesos, cales y cementos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "26",
+        "CAPITULO_NOMBRE": "Minerales, escorias y cenizas",
+        "CAPITULO_LABEL": "26 - Minerales, escorias y cenizas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "27",
+        "CAPITULO_NOMBRE": "Combustibles y aceites minerales y sus productos",
+        "CAPITULO_LABEL": "27 - Combustibles y aceites minerales y sus productos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "28",
+        "CAPITULO_NOMBRE": "Productos químicos inorgánicos",
+        "CAPITULO_LABEL": "28 - Productos químicos inorgánicos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "29",
+        "CAPITULO_NOMBRE": "Productos químicos orgánicos",
+        "CAPITULO_LABEL": "29 - Productos químicos orgánicos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "30",
+        "CAPITULO_NOMBRE": "Productos farmacéuticos",
+        "CAPITULO_LABEL": "30 - Productos farmacéuticos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "31",
+        "CAPITULO_NOMBRE": "Abonos",
+        "CAPITULO_LABEL": "31 - Abonos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "32",
+        "CAPITULO_NOMBRE": "Extractos curtientes, pinturas, tintas",
+        "CAPITULO_LABEL": "32 - Extractos curtientes, pinturas, tintas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "33",
+        "CAPITULO_NOMBRE": "Aceites esenciales, perfumería, cosméticos",
+        "CAPITULO_LABEL": "33 - Aceites esenciales, perfumería, cosméticos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "34",
+        "CAPITULO_NOMBRE": "Jabones, ceras artificiales, pastas",
+        "CAPITULO_LABEL": "34 - Jabones, ceras artificiales, pastas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "35",
+        "CAPITULO_NOMBRE": "Materias albuminoideas, colas",
+        "CAPITULO_LABEL": "35 - Materias albuminoideas, colas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "36",
+        "CAPITULO_NOMBRE": "Pólvoras, explosivos, fósforos",
+        "CAPITULO_LABEL": "36 - Pólvoras, explosivos, fósforos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "37",
+        "CAPITULO_NOMBRE": "Productos fotográficos, cinematográficos",
+        "CAPITULO_LABEL": "37 - Productos fotográficos, cinematográficos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "38",
+        "CAPITULO_NOMBRE": "Productos diversos de las industrias químicas",
+        "CAPITULO_LABEL": "38 - Productos diversos de las industrias químicas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "39",
+        "CAPITULO_NOMBRE": "Materias plásticas y manufacturas",
+        "CAPITULO_LABEL": "39 - Materias plásticas y manufacturas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "40",
+        "CAPITULO_NOMBRE": "Caucho y manufacturas",
+        "CAPITULO_LABEL": "40 - Caucho y manufacturas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "41",
+        "CAPITULO_NOMBRE": "Pieles y cueros",
+        "CAPITULO_LABEL": "41 - Pieles y cueros"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "42",
+        "CAPITULO_NOMBRE": "Manufacturas de cuero, artículos de viaje, bolsos",
+        "CAPITULO_LABEL": "42 - Manufacturas de cuero, artículos de viaje, bolsos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "43",
+        "CAPITULO_NOMBRE": "Peletería y confecciones",
+        "CAPITULO_LABEL": "43 - Peletería y confecciones"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "44",
+        "CAPITULO_NOMBRE": "Madera, carbón vegetal y manufacturas de madera",
+        "CAPITULO_LABEL": "44 - Madera, carbón vegetal y manufacturas de madera"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "45",
+        "CAPITULO_NOMBRE": "Corcho y sus manufacturas",
+        "CAPITULO_LABEL": "45 - Corcho y sus manufacturas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "46",
+        "CAPITULO_NOMBRE": "Manufactura de espartería y cestería",
+        "CAPITULO_LABEL": "46 - Manufactura de espartería y cestería"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "47",
+        "CAPITULO_NOMBRE": "Pastas de madera, desperdicios de papel o cartón",
+        "CAPITULO_LABEL": "47 - Pastas de madera, desperdicios de papel o cartón"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "48",
+        "CAPITULO_NOMBRE": "Papel, cartón y sus manufacturas",
+        "CAPITULO_LABEL": "48 - Papel, cartón y sus manufacturas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "49",
+        "CAPITULO_NOMBRE": "Productos editoriales, prensa, textos",
+        "CAPITULO_LABEL": "49 - Productos editoriales, prensa, textos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "50",
+        "CAPITULO_NOMBRE": "Seda",
+        "CAPITULO_LABEL": "50 - Seda"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "51",
+        "CAPITULO_NOMBRE": "Lana y pelo fino u ordinario; hilados y tejidos de crin",
+        "CAPITULO_LABEL": "51 - Lana y pelo fino u ordinario; hilados y tejidos de crin"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "52",
+        "CAPITULO_NOMBRE": "Algodón",
+        "CAPITULO_LABEL": "52 - Algodón"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "53",
+        "CAPITULO_NOMBRE": "Demás fibras vegetales, hilados de papel",
+        "CAPITULO_LABEL": "53 - Demás fibras vegetales, hilados de papel"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "54",
+        "CAPITULO_NOMBRE": "Filamentos sintéticos o artificiales",
+        "CAPITULO_LABEL": "54 - Filamentos sintéticos o artificiales"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "55",
+        "CAPITULO_NOMBRE": "Fibras sintéticas o artificiales discontinuas",
+        "CAPITULO_LABEL": "55 - Fibras sintéticas o artificiales discontinuas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "56",
+        "CAPITULO_NOMBRE": "Guata, fieltro y telas sin tejer; cordeles ,cuerdas, cordajes",
+        "CAPITULO_LABEL": "56 - Guata, fieltro y telas sin tejer; cordeles ,cuerdas, cordajes"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "57",
+        "CAPITULO_NOMBRE": "Alfombras y materias textiles",
+        "CAPITULO_LABEL": "57 - Alfombras y materias textiles"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "58",
+        "CAPITULO_NOMBRE": "Tejidos especiales, superficies textiles con pelo",
+        "CAPITULO_LABEL": "58 - Tejidos especiales, superficies textiles con pelo"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "59",
+        "CAPITULO_NOMBRE": "Tejidos impregnados, recubiertos",
+        "CAPITULO_LABEL": "59 - Tejidos impregnados, recubiertos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "60",
+        "CAPITULO_NOMBRE": "Tejidos de punto",
+        "CAPITULO_LABEL": "60 - Tejidos de punto"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "61",
+        "CAPITULO_NOMBRE": "Prendas y complementos de vestir, de punto",
+        "CAPITULO_LABEL": "61 - Prendas y complementos de vestir, de punto"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "62",
+        "CAPITULO_NOMBRE": "Prendas y complementos de vestir, excepto de punto",
+        "CAPITULO_LABEL": "62 - Prendas y complementos de vestir, excepto de punto"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "63",
+        "CAPITULO_NOMBRE": "Demás artículos textiles confeccionados",
+        "CAPITULO_LABEL": "63 - Demás artículos textiles confeccionados"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "64",
+        "CAPITULO_NOMBRE": "Calzado, botines, artículos análogos y partes",
+        "CAPITULO_LABEL": "64 - Calzado, botines, artículos análogos y partes"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "65",
+        "CAPITULO_NOMBRE": "Artículos de sombrerería y partes",
+        "CAPITULO_LABEL": "65 - Artículos de sombrerería y partes"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "66",
+        "CAPITULO_NOMBRE": "Paraguas, bastones, látigos y sus partes",
+        "CAPITULO_LABEL": "66 - Paraguas, bastones, látigos y sus partes"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "67",
+        "CAPITULO_NOMBRE": "Plumas, flores artificiales; manufactura de cabellos",
+        "CAPITULO_LABEL": "67 - Plumas, flores artificiales; manufactura de cabellos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "68",
+        "CAPITULO_NOMBRE": "Manufacturas de piedra, yeso, cemento, mica y análogas",
+        "CAPITULO_LABEL": "68 - Manufacturas de piedra, yeso, cemento, mica y análogas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "69",
+        "CAPITULO_NOMBRE": "Productos cerámicos",
+        "CAPITULO_LABEL": "69 - Productos cerámicos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "70",
+        "CAPITULO_NOMBRE": "Vidrio y manufacturas",
+        "CAPITULO_LABEL": "70 - Vidrio y manufacturas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "71",
+        "CAPITULO_NOMBRE": "Perlas finas, piedras y metales preciosos",
+        "CAPITULO_LABEL": "71 - Perlas finas, piedras y metales preciosos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "72",
+        "CAPITULO_NOMBRE": "Fundición, hierro y acero",
+        "CAPITULO_LABEL": "72 - Fundición, hierro y acero"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "73",
+        "CAPITULO_NOMBRE": "Manufactura de fundición, de hierro o acero",
+        "CAPITULO_LABEL": "73 - Manufactura de fundición, de hierro o acero"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "74",
+        "CAPITULO_NOMBRE": "Cobre y sus manufacturas",
+        "CAPITULO_LABEL": "74 - Cobre y sus manufacturas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "75",
+        "CAPITULO_NOMBRE": "Níquel y sus manufacturas",
+        "CAPITULO_LABEL": "75 - Níquel y sus manufacturas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "76",
+        "CAPITULO_NOMBRE": "Aluminio y sus manufacturas",
+        "CAPITULO_LABEL": "76 - Aluminio y sus manufacturas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "78",
+        "CAPITULO_NOMBRE": "Plomo y manufacturas",
+        "CAPITULO_LABEL": "78 - Plomo y manufacturas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "79",
+        "CAPITULO_NOMBRE": "Zinc y manufacturas",
+        "CAPITULO_LABEL": "79 - Zinc y manufacturas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "80",
+        "CAPITULO_NOMBRE": "Estaño y manufacturas",
+        "CAPITULO_LABEL": "80 - Estaño y manufacturas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "81",
+        "CAPITULO_NOMBRE": "Demás metales comunes, \"cermets\" y manufacturas",
+        "CAPITULO_LABEL": "81 - Demás metales comunes, \"cermets\" y manufacturas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "82",
+        "CAPITULO_NOMBRE": "Herramientas y útiles, cuchillería y cubiertos",
+        "CAPITULO_LABEL": "82 - Herramientas y útiles, cuchillería y cubiertos"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "83",
+        "CAPITULO_NOMBRE": "Manufacturas diversas de metales comunes",
+        "CAPITULO_LABEL": "83 - Manufacturas diversas de metales comunes"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "84",
+        "CAPITULO_NOMBRE": "Reactores nucleares, calderas, máquinas y partes",
+        "CAPITULO_LABEL": "84 - Reactores nucleares, calderas, máquinas y partes"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "85",
+        "CAPITULO_NOMBRE": "Aparatos y material eléctrico, de grabación o imagen",
+        "CAPITULO_LABEL": "85 - Aparatos y material eléctrico, de grabación o imagen"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "86",
+        "CAPITULO_NOMBRE": "Vehículos y material para vía férrea, aparatos de señalización",
+        "CAPITULO_LABEL": "86 - Vehículos y material para vía férrea, aparatos de señalización"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "87",
+        "CAPITULO_NOMBRE": "Vehículos automóviles, tractores, ciclos, partes y accesorios",
+        "CAPITULO_LABEL": "87 - Vehículos automóviles, tractores, ciclos, partes y accesorios"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "88",
+        "CAPITULO_NOMBRE": "Navegación aérea o espacial",
+        "CAPITULO_LABEL": "88 - Navegación aérea o espacial"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "89",
+        "CAPITULO_NOMBRE": "Navegación marítima o fluvial",
+        "CAPITULO_LABEL": "89 - Navegación marítima o fluvial"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "90",
+        "CAPITULO_NOMBRE": "Instrumentos y aparatos de óptica, fotografía, cinematografía",
+        "CAPITULO_LABEL": "90 - Instrumentos y aparatos de óptica, fotografía, cinematografía"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "91",
+        "CAPITULO_NOMBRE": "Relojería",
+        "CAPITULO_LABEL": "91 - Relojería"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "92",
+        "CAPITULO_NOMBRE": "Instrumentos de música, partes y accesorios",
+        "CAPITULO_LABEL": "92 - Instrumentos de música, partes y accesorios"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "93",
+        "CAPITULO_NOMBRE": "Armas y municiones, sus partes y accesorios",
+        "CAPITULO_LABEL": "93 - Armas y municiones, sus partes y accesorios"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "94",
+        "CAPITULO_NOMBRE": "Muebles",
+        "CAPITULO_LABEL": "94 - Muebles"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "95",
+        "CAPITULO_NOMBRE": "Juguetes, artículos para recreo, deporte; partes y accesorios",
+        "CAPITULO_LABEL": "95 - Juguetes, artículos para recreo, deporte; partes y accesorios"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "96",
+        "CAPITULO_NOMBRE": "Manufacturas diversas",
+        "CAPITULO_LABEL": "96 - Manufacturas diversas"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "97",
+        "CAPITULO_NOMBRE": "Objetos de arte, de colección o de antigüedad",
+        "CAPITULO_LABEL": "97 - Objetos de arte, de colección o de antigüedad"
+      },
+      {
+        "CAPITULO_SUBPARTIDA": "98",
+        "CAPITULO_NOMBRE": "Disposiciones de tratamiento especial",
+        "CAPITULO_LABEL": "98 - Disposiciones de tratamiento especial"
+      }
+    ],
+    "divipola_departamentos": [
+      {
+        "DPTO1_CODNUM_VALIDO": "5",
+        "DPTO1_CODTXT": "05",
+        "DPTO1_NOMBRE": "ANTIOQUIA",
+        "DPTO1_LABEL": "05 - ANTIOQUIA",
+        "DPTO1_LATITUD": 6.702032125,
+        "DPTO1_LONGITUD": -75.504557037
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "8",
+        "DPTO1_CODTXT": "08",
+        "DPTO1_NOMBRE": "ATLÁNTICO",
+        "DPTO1_LABEL": "08 - ATLÁNTICO",
+        "DPTO1_LATITUD": 10.677009534,
+        "DPTO1_LONGITUD": -74.965219492
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "11",
+        "DPTO1_CODTXT": "11",
+        "DPTO1_NOMBRE": "BOGOTÁ, D.C.",
+        "DPTO1_LABEL": "11 - BOGOTÁ, D.C.",
+        "DPTO1_LATITUD": 4.316107698,
+        "DPTO1_LONGITUD": -74.181072702
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "13",
+        "DPTO1_CODTXT": "13",
+        "DPTO1_NOMBRE": "BOLÍVAR",
+        "DPTO1_LABEL": "13 - BOLÍVAR",
+        "DPTO1_LATITUD": 8.079796863,
+        "DPTO1_LONGITUD": -74.235148136
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "15",
+        "DPTO1_CODTXT": "15",
+        "DPTO1_NOMBRE": "BOYACÁ",
+        "DPTO1_LABEL": "15 - BOYACÁ",
+        "DPTO1_LATITUD": 5.891672889,
+        "DPTO1_LONGITUD": -72.627880544
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "17",
+        "DPTO1_CODTXT": "17",
+        "DPTO1_NOMBRE": "CALDAS",
+        "DPTO1_LABEL": "17 - CALDAS",
+        "DPTO1_LATITUD": 5.280139978,
+        "DPTO1_LONGITUD": -75.274983037
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "18",
+        "DPTO1_CODTXT": "18",
+        "DPTO1_NOMBRE": "CAQUETÁ",
+        "DPTO1_LABEL": "18 - CAQUETÁ",
+        "DPTO1_LATITUD": 0.798556195,
+        "DPTO1_LONGITUD": -73.959467561
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "19",
+        "DPTO1_CODTXT": "19",
+        "DPTO1_NOMBRE": "CAUCA",
+        "DPTO1_LABEL": "19 - CAUCA",
+        "DPTO1_LATITUD": 2.396833887,
+        "DPTO1_LONGITUD": -76.824232828
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "20",
+        "DPTO1_CODTXT": "20",
+        "DPTO1_NOMBRE": "CESAR",
+        "DPTO1_LABEL": "20 - CESAR",
+        "DPTO1_LATITUD": 9.53665993,
+        "DPTO1_LONGITUD": -73.517831544
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "23",
+        "DPTO1_CODTXT": "23",
+        "DPTO1_NOMBRE": "CÓRDOBA",
+        "DPTO1_LABEL": "23 - CÓRDOBA",
+        "DPTO1_LATITUD": 8.358549754,
+        "DPTO1_LONGITUD": -75.792008718
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "25",
+        "DPTO1_CODTXT": "25",
+        "DPTO1_NOMBRE": "CUNDINAMARCA",
+        "DPTO1_LABEL": "25 - CUNDINAMARCA",
+        "DPTO1_LATITUD": 4.771120716,
+        "DPTO1_LONGITUD": -74.431110916
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "27",
+        "DPTO1_CODTXT": "27",
+        "DPTO1_NOMBRE": "CHOCÓ",
+        "DPTO1_LABEL": "27 - CHOCÓ",
+        "DPTO1_LATITUD": 5.397581542,
+        "DPTO1_LONGITUD": -76.942811002
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "41",
+        "DPTO1_CODTXT": "41",
+        "DPTO1_NOMBRE": "HUILA",
+        "DPTO1_LABEL": "41 - HUILA",
+        "DPTO1_LATITUD": 2.570143029,
+        "DPTO1_LONGITUD": -75.584348363
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "44",
+        "DPTO1_CODTXT": "44",
+        "DPTO1_NOMBRE": "LA GUAJIRA",
+        "DPTO1_LABEL": "44 - LA GUAJIRA",
+        "DPTO1_LATITUD": 11.476870077,
+        "DPTO1_LONGITUD": -72.429510724
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "47",
+        "DPTO1_CODTXT": "47",
+        "DPTO1_NOMBRE": "MAGDALENA",
+        "DPTO1_LABEL": "47 - MAGDALENA",
+        "DPTO1_LATITUD": 10.24738355,
+        "DPTO1_LONGITUD": -74.26175733
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "50",
+        "DPTO1_CODTXT": "50",
+        "DPTO1_NOMBRE": "META",
+        "DPTO1_LABEL": "50 - META",
+        "DPTO1_LATITUD": 3.345562732,
+        "DPTO1_LONGITUD": -72.95645988
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "52",
+        "DPTO1_CODTXT": "52",
+        "DPTO1_NOMBRE": "NARIÑO",
+        "DPTO1_LABEL": "52 - NARIÑO",
+        "DPTO1_LATITUD": 1.571094987,
+        "DPTO1_LONGITUD": -77.87020496
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "54",
+        "DPTO1_CODTXT": "54",
+        "DPTO1_NOMBRE": "NORTE DE SANTANDER",
+        "DPTO1_LABEL": "54 - NORTE DE SANTANDER",
+        "DPTO1_LATITUD": 8.09513751,
+        "DPTO1_LONGITUD": -72.881882969
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "63",
+        "DPTO1_CODTXT": "63",
+        "DPTO1_NOMBRE": "QUINDÍO",
+        "DPTO1_LABEL": "63 - QUINDÍO",
+        "DPTO1_LATITUD": 4.455241567,
+        "DPTO1_LONGITUD": -75.689628528
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "66",
+        "DPTO1_CODTXT": "66",
+        "DPTO1_NOMBRE": "RISARALDA",
+        "DPTO1_LABEL": "66 - RISARALDA",
+        "DPTO1_LATITUD": 5.240757239,
+        "DPTO1_LONGITUD": -76.002444694
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "68",
+        "DPTO1_CODTXT": "68",
+        "DPTO1_NOMBRE": "SANTANDER",
+        "DPTO1_LABEL": "68 - SANTANDER",
+        "DPTO1_LATITUD": 6.693633184,
+        "DPTO1_LONGITUD": -73.486008938
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "70",
+        "DPTO1_CODTXT": "70",
+        "DPTO1_NOMBRE": "SUCRE",
+        "DPTO1_LABEL": "70 - SUCRE",
+        "DPTO1_LATITUD": 9.064941448,
+        "DPTO1_LONGITUD": -75.109817552
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "73",
+        "DPTO1_CODTXT": "73",
+        "DPTO1_NOMBRE": "TOLIMA",
+        "DPTO1_LABEL": "73 - TOLIMA",
+        "DPTO1_LATITUD": 4.03477252,
+        "DPTO1_LONGITUD": -75.255827095
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "76",
+        "DPTO1_CODTXT": "76",
+        "DPTO1_NOMBRE": "VALLE DEL CAUCA",
+        "DPTO1_LABEL": "76 - VALLE DEL CAUCA",
+        "DPTO1_LATITUD": 3.569858693,
+        "DPTO1_LONGITUD": -76.62850427
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "81",
+        "DPTO1_CODTXT": "81",
+        "DPTO1_NOMBRE": "ARAUCA",
+        "DPTO1_LABEL": "81 - ARAUCA",
+        "DPTO1_LATITUD": 6.569577215,
+        "DPTO1_LONGITUD": -70.967323937
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "85",
+        "DPTO1_CODTXT": "85",
+        "DPTO1_NOMBRE": "CASANARE",
+        "DPTO1_LABEL": "85 - CASANARE",
+        "DPTO1_LATITUD": 5.404064237,
+        "DPTO1_LONGITUD": -71.601880726
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "86",
+        "DPTO1_CODTXT": "86",
+        "DPTO1_NOMBRE": "PUTUMAYO",
+        "DPTO1_LABEL": "86 - PUTUMAYO",
+        "DPTO1_LATITUD": 0.3673031,
+        "DPTO1_LONGITUD": -75.514061833
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "88",
+        "DPTO1_CODTXT": "88",
+        "DPTO1_NOMBRE": "ARCHIPIÉLAGO DE SAN ANDRÉS, PROVIDENCIA Y SANTA CATALINA",
+        "DPTO1_LABEL": "88 - ARCHIPIÉLAGO DE SAN ANDRÉS, PROVIDENCIA Y SANTA CATALINA",
+        "DPTO1_LATITUD": 12.543115116,
+        "DPTO1_LONGITUD": -81.717623824
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "91",
+        "DPTO1_CODTXT": "91",
+        "DPTO1_NOMBRE": "AMAZONAS",
+        "DPTO1_LABEL": "91 - AMAZONAS",
+        "DPTO1_LATITUD": -1.54622768,
+        "DPTO1_LONGITUD": -71.502128578
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "94",
+        "DPTO1_CODTXT": "94",
+        "DPTO1_NOMBRE": "GUAINÍA",
+        "DPTO1_LABEL": "94 - GUAINÍA",
+        "DPTO1_LATITUD": 2.727842865,
+        "DPTO1_LONGITUD": -68.816612721
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "95",
+        "DPTO1_CODTXT": "95",
+        "DPTO1_NOMBRE": "GUAVIARE",
+        "DPTO1_LABEL": "95 - GUAVIARE",
+        "DPTO1_LATITUD": 1.924531973,
+        "DPTO1_LONGITUD": -72.128595691
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "97",
+        "DPTO1_CODTXT": "97",
+        "DPTO1_NOMBRE": "VAUPÉS",
+        "DPTO1_LABEL": "97 - VAUPÉS",
+        "DPTO1_LATITUD": 0.64624561,
+        "DPTO1_LONGITUD": -70.561405657
+      },
+      {
+        "DPTO1_CODNUM_VALIDO": "99",
+        "DPTO1_CODTXT": "99",
+        "DPTO1_NOMBRE": "VICHADA",
+        "DPTO1_LABEL": "99 - VICHADA",
+        "DPTO1_LATITUD": 4.713557125,
+        "DPTO1_LONGITUD": -69.41400011
+      }
+    ]
+  },
+  "ui_metrics": [
+    "colombia_total_fob_usd_microdato",
+    "selected_cod_sal_fob_usd",
+    "selected_cod_sal_via_fob_usd",
+    "top_chapters_by_selected_cod_sal",
+    "sin_depto_asociado_fob_usd"
+  ],
+  "filter_dimensions": [
+    "year",
+    "DPTO1",
+    "COD_SAL",
+    "VIA",
+    "MODAD",
+    "CAPITULO_SUBPARTIDA"
+  ],
+  "worlds": {
+    "A": "DPTO1 -> COD_SAL",
+    "B": "COD_SAL -> COD_PAI4"
+  },
+  "notes": [
+    "Los totales nacionales del HUD salen de df_sprc completo para coincidir con anexos/microdato.",
+    "Las bases de mundos usan df_sprc_2004_2025_real, es decir modalidades 198 y 199.",
+    "SUBPARTIDA se normaliza a 10 digitos y CAPITULO_SUBPARTIDA toma las dos primeras posiciones.",
+    "CAPITULO_LABEL proviene de capitulos_arancel.xlsx.",
+    "DPTO1 se valida contra DIVIPOLA_Departamentos.xlsx::CODNUM; los no asociados se agrupan como Sin depto. asociado."
+  ]
+}
